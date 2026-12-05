@@ -18,7 +18,23 @@ area-grouped cross-validation (LightGBM R² 0.55 with whole SA4s held out) and a
 measured properly: TF-IDF + logistic regression beat a zero-shot RoBERTa on macro-F1 (0.694 vs 0.593).
 
 **[claude-mods](https://github.com/Akash001uts/claude-mods)** · TypeScript<br>
-Plugins for Claude Code: a context window bar and an automatic context handoff, published as an installable marketplace.
+10 mods for Claude Code that I use every day, published as an installable marketplace. Most come as a lite version
+(skills only, nothing to run in the background), which is the one I'd start with:
+[auto-handoff](https://github.com/Akash001uts/claude-mods/tree/main/lite/auto-handoff),
+[pinned-notes](https://github.com/Akash001uts/claude-mods/tree/main/lite/pinned-notes),
+[voice-profile](https://github.com/Akash001uts/claude-mods/tree/main/lite/voice-profile),
+[assessment-marker](https://github.com/Akash001uts/claude-mods/tree/main/lite/assessment-marker),
+[session-archive](https://github.com/Akash001uts/claude-mods/tree/main/lite/session-archive),
+[course-correct](https://github.com/Akash001uts/claude-mods/tree/main/lite/course-correct),
+[tool-guards](https://github.com/Akash001uts/claude-mods/tree/main/lite/tool-guards),
+[needs-you](https://github.com/Akash001uts/claude-mods/tree/main/lite/needs-you),
+[application-assistant](https://github.com/Akash001uts/claude-mods/tree/main/lite/application-assistant)
+and [context-bar](https://github.com/Akash001uts/claude-mods/tree/main/plugins/context-bar) (full version only).
+
+```
+/plugin marketplace add Akash001uts/claude-mods
+/plugin install auto-handoff-lite@akash-mods
+```
 
 ## Outside of code
 - Chapter Lead, Google Developer Group on Campus UTS
