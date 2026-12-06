@@ -23,17 +23,16 @@ Three data projects, each with a write-up of what I found:
 
 **[claude-mods](https://github.com/Akash001uts/claude-mods)** · TypeScript<br>
 10 mods for Claude Code that I use every day, published as an installable marketplace. Most come as a lite version
-(skills only, nothing to run in the background), which is the one I'd start with:
-[auto-handoff](https://github.com/Akash001uts/claude-mods/tree/main/lite/auto-handoff),
-[pinned-notes](https://github.com/Akash001uts/claude-mods/tree/main/lite/pinned-notes),
-[voice-profile](https://github.com/Akash001uts/claude-mods/tree/main/lite/voice-profile),
-[assessment-marker](https://github.com/Akash001uts/claude-mods/tree/main/lite/assessment-marker),
-[session-archive](https://github.com/Akash001uts/claude-mods/tree/main/lite/session-archive),
-[course-correct](https://github.com/Akash001uts/claude-mods/tree/main/lite/course-correct),
-[tool-guards](https://github.com/Akash001uts/claude-mods/tree/main/lite/tool-guards),
-[needs-you](https://github.com/Akash001uts/claude-mods/tree/main/lite/needs-you),
-[application-assistant](https://github.com/Akash001uts/claude-mods/tree/main/lite/application-assistant)
-and [context-bar](https://github.com/Akash001uts/claude-mods/tree/main/plugins/context-bar) (full version only).
+(skills only, nothing to run in the background), which is the one I'd start with. Four of them:
+- **[auto-handoff](https://github.com/Akash001uts/claude-mods/tree/main/lite/auto-handoff):** hands a long session off cleanly before it compacts, with a handoff
+  file and a kickoff prompt.
+- **[context-bar](https://github.com/Akash001uts/claude-mods/tree/main/plugins/context-bar):** an always-on bar showing how full the context window is, plus your
+  rate limits (full version only).
+- **[assessment-marker](https://github.com/Akash001uts/claude-mods/tree/main/lite/assessment-marker):** marks uni assessments against the real rubric, with HD as
+  the bar.
+- **[voice-profile](https://github.com/Akash001uts/claude-mods/tree/main/lite/voice-profile):** learns how you write once, then drafts messages that sound like you.
+
+And six more, [listed in the repo](https://github.com/Akash001uts/claude-mods#readme).
 
 ```
 /plugin marketplace add Akash001uts/claude-mods
