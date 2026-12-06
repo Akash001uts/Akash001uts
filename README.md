@@ -1,9 +1,11 @@
 # Hi, I'm Akash
 
-I study a Bachelor of IT (Data Analytics) at UTS in Sydney and graduate in July 2028. I like building things where
+I study a Bachelor of IT (Data Analytics) at UTS in Sydney and graduate in 2028. I like building things where
 speed and correctness can actually be measured, from a C++ matching engine down to spatial models of
-Australian health data. I'm looking for 2027 internships in quant, software engineering and data. I've also started contributing to open
-source and want to do more of it, mostly to learn how bigger projects are built and maintained.
+Australian health data. I'm looking for 2027 internships in quant, software engineering and data.
+
+I previously analysed operating-room scheduling data at Khoo Teck Puat Hospital in Singapore. Here I publish my C++ systems work, data analyses, and developer tools.
+I've also [checked a Windows compiler warning report for Google Benchmark](https://github.com/google/benchmark/issues/826#issuecomment-7451738764) and [reviewed UUID test cases for the JSON Schema Test Suite](https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/1299#pullrequestreview-6207760710).
 
 ## What I've built
 
