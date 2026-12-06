@@ -2,7 +2,8 @@
 
 I study a Bachelor of IT (Data Analytics) at UTS in Sydney and graduate in July 2028. I like building things where
 speed and correctness can actually be measured, from a C++ matching engine down to spatial models of
-Australian health data. I'm looking for 2027 internships in quant, software engineering and data.
+Australian health data. I'm looking for 2027 internships in quant, software engineering and data. I've also started contributing to open
+source and want to do more of it, mostly to learn how bigger projects are built and maintained.
 
 ## What I've built
 
