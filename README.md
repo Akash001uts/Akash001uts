@@ -12,10 +12,14 @@ On real NASDAQ data it replays 37.8M messages per second at a p50 of 41 ns per m
 so I test it against a naive reference implementation message by message.
 
 **[Data-Analytics-Portfolio](https://github.com/Akash001uts/Data-Analytics-Portfolio)** · Python<br>
-Where in Australia are preventable hospital admissions higher than expected? Spatial ML at SA3 level with
-area-grouped cross-validation (LightGBM R² 0.55 with whole SA4s held out) and an
-[interactive map](https://akash001uts.github.io/Data-Analytics-Portfolio/). Plus a sentiment model comparison
-measured properly: TF-IDF + logistic regression beat a zero-shot RoBERTa on macro-F1 (0.694 vs 0.593).
+Three data projects, each with a write-up of what I found:
+- **[Avoidable hospital admissions](https://github.com/Akash001uts/Data-Analytics-Portfolio/tree/main/projects/avoidable-hospitalisations):** where in Australia preventable admissions are
+  higher than expected. Spatial ML at SA3 level with area-grouped cross-validation (LightGBM R² 0.55 with whole SA4s
+  held out) and an [interactive map](https://akash001uts.github.io/Data-Analytics-Portfolio/).
+- **[Sentiment analysis, redone](https://github.com/Akash001uts/Data-Analytics-Portfolio/tree/main/projects/sentiment-analysis):** seven models measured properly. TF-IDF + logistic
+  regression beat a zero-shot RoBERTa on macro-F1 (0.694 vs 0.593).
+- **[Stock market anomalies](https://github.com/Akash001uts/Data-Analytics-Portfolio/tree/main/projects/anomaly-decay):** the average anomaly loses about half its return once the
+  paper is out, and a hindsight backtest's Sharpe of 1.85 falls to 1.07 in real time.
 
 **[claude-mods](https://github.com/Akash001uts/claude-mods)** · TypeScript<br>
 10 mods for Claude Code that I use every day, published as an installable marketplace. Most come as a lite version
